@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-78114871ad.gdtqz.cn/sitemap.xml
